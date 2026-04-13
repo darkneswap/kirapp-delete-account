@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kirapp - Hesap & Veri Silme</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #0B1628;
+    color: #F0EBE0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    background: #162035;
+    border: 1px solid rgba(201,168,76,0.18);
+    border-radius: 24px;
+    padding: 40px 36px;
+    max-width: 560px;
+    width: 100%;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .logo-icon {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #C9A84C, #E8C97A);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 900;
+    color: #0B1628;
+  }
+  .logo-text { font-size: 22px; font-weight: 800; color: #F0EBE0; }
+  .logo-sub { font-size: 12px; color: #8A9BB5; margin-top: 2px; }
+  h1 {
+    font-size: 24px;
+    font-weight: 800;
+    color: #F0EBE0;
+    margin-bottom: 8px;
+  }
+  .subtitle {
+    font-size: 14px;
+    color: #8A9BB5;
+    margin-bottom: 32px;
+    line-height: 1.6;
+  }
+  .section {
+    background: #1A3356;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #C9A84C;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .step {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  .step:last-child { margin-bottom: 0; }
+  .step-num {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.30);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 800;
+    color: #C9A84C;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .step-text { font-size: 13px; color: #8A9BB5; line-height: 1.6; }
+  .step-text strong { color: #F0EBE0; }
+  .warning {
+    background: rgba(232,116,138,0.08);
+    border: 1px solid rgba(232,116,138,0.25);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  .warning-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #E8748A;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .warning-text { font-size: 12px; color: #8A9BB5; line-height: 1.6; }
+  .data-list { list-style: none; }
+  .data-list li {
+    font-size: 12px;
+    color: #8A9BB5;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .data-list li:last-child { border-bottom: none; }
+  .data-list li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #E8748A;
+    flex-shrink: 0;
+  }
+  .contact {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 12px;
+    color: #4A6080;
+    line-height: 1.8;
+  }
+  .contact a { color: #C9A84C; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  .badge {
+    display: inline-block;
+    background: rgba(44,196,168,0.12);
+    color: #2CC4A8;
+    border-radius: 8px;
+    padding: 2px 8px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo">
+      <div class="logo-icon">K</div>
+      <div>
+        <div class="logo-text">Kirapp</div>
+        <div class="logo-sub">Akıllı Mülk & Kiracı Yönetimi</div>
+      </div>
+    </div>
+
+    <h1>Hesap & Veri Silme</h1>
+    <p class="subtitle">
+      Hesabınızı ve verilerinizi silmek için aşağıdaki adımları izleyin.
+      Silme işlemi anında gerçekleşir ve geri alınamaz.
+    </p>
+
+    <!-- HESAP SİLME ADIMLARI -->
+    <div class="section">
+      <div class="section-title">🗑 Hesabımı Nasıl Silerim?</div>
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Kirapp uygulamasını açın ve hesabınıza <strong>giriş yapın</strong>.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Ana ekranda sağ üstteki <strong>profil ikonuna</strong> dokunun.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Profil sayfasının alt kısmındaki <strong>"Tehlikeli Bölge"</strong> bölümüne kadar kaydırın.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text"><strong>"Hesabımı ve Verilerimi Sil"</strong> butonuna dokunun.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-text">Onay ekranında <strong>"Kalıcı Olarak Sil"</strong> seçeneğini onaylayın. İşlem tamamdır.</div>
+      </div>
+    </div>
+
+    <!-- SİLİNECEK VERİLER -->
+    <div class="warning">
+      <div class="warning-title">⚠️ Silinen Veriler</div>
+      <div class="warning-text" style="margin-bottom: 10px;">
+        Hesabınızı sildiğinizde aşağıdaki tüm verileriniz <strong style="color:#E8748A">kalıcı olarak silinir</strong>:
+      </div>
+      <ul class="data-list">
+        <li>Tüm mülk kayıtları ve bilgileri</li>
+        <li>Tüm kiracı bilgileri ve sözleşmeler</li>
+        <li>Tüm ödeme kayıtları ve geçmişi</li>
+        <li>Tüm gider kayıtları</li>
+        <li>Hesap bilgileri ve profil verileri</li>
+      </ul>
+    </div>
+
+    <!-- UYGULAMA YOKSa -->
+    <div class="section">
+      <div class="section-title">📧 Uygulamaya Erişemiyorsanız</div>
+      <div class="step">
+        <div class="step-num">✉</div>
+        <div class="step-text">
+          Uygulamaya erişemiyorsanız <strong>emrekarabulut@hotmail.com.tr</strong> adresine
+          <strong>"Hesap Silme Talebi"</strong> konusuyla e-posta gönderin.
+          Talebiniz <strong>48 saat</strong> içinde işleme alınır.
+        </div>
+      </div>
+    </div>
+
+    <!-- SAKLAMA SÜRESİ -->
+    <div class="section">
+      <div class="section-title">📅 Veri Saklama Süresi</div>
+      <div class="step">
+        <div class="step-num">ℹ</div>
+        <div class="step-text">
+          Hesap silme işlemi <strong>anında</strong> gerçekleşir. Tüm kişisel verileriniz
+          Supabase altyapısından derhal kaldırılır. Yedekleme sistemlerinden silinmesi
+          maksimum <strong>30 gün</strong> sürebilir.
+        </div>
+      </div>
+    </div>
+
+    <div class="contact">
+      <strong style="color:#F0EBE0">Kirapp</strong> &mdash; Akıllı Mülk & Kiracı Yönetimi<br>
+      İletişim: <a href="mailto:emrekarabulut@hotmail.com.tr">emrekarabulut@hotmail.com.tr</a><br>
+      <span style="color:#4A6080; font-size:11px;">Bu sayfa Google Play Store gereksinimleri kapsamında yayınlanmıştır.</span>
+    </div>
+  </div>
+</body>
+</html>
